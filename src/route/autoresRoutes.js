@@ -1,14 +1,35 @@
-import { Router } from "express";
-import AutoresController from "../controller/autoresController";
+import express from "express";
+const router = express.Router();
+import * as autoresController from "../controller/autoresController.js";
 
-const router = Router();
+// ======================================
+// ROTA PARA LISTAR TODOS OS AUTORES
+// ======================================
+router.get("/", autoresController.listarTodos);
 
-router
-  .get("/autores", AutoresController.listarTodos)
-  .get("/autores/busca", AutoresController.buscarPorNome)
-  .get("/autores/:id", AutoresController.buscarPorId)
-  .post("/autores", AutoresController.cadastrar)
-  .put("/autores/:id", AutoresController.atualizar)
-  .delete("/autores/:id", AutoresController.remover);
+// ======================================
+// ROTA PARA BUSCAR AUTOR POR NOME
+// ======================================
+router.get("/busca", autoresController.buscarPorNome);
+
+// ======================================
+// ROTA PARA BUSCAR AUTOR POR ID
+// ======================================
+router.get("/:id", autoresController.buscarPorId);
+
+// ======================================
+// ROTA PARA CADASTRAR UM NOVO AUTOR
+// ======================================
+router.post("/", autoresController.cadastrar);
+
+// ======================================
+// ROTA PARA ATUALIZAR UM AUTOR
+// ======================================
+router.put("/:id", autoresController.atualizar);
+
+// ======================================
+// ROTA PARA DELETAR UM AUTOR
+// ======================================
+router.delete("/:id", autoresController.remover);
 
 export default router;

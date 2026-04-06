@@ -1,15 +1,17 @@
-const express = require("express");
+import express from "express";
 const app = express();
 
-const livrosRoutes = require("./route/livrosRoutes");
+import livrosRoutes from "./route/livrosRoutes.js";
+import autoresRoutes from "./route/autoresRoutes.js";
 
 app.use(express.json());
 
 // Rotas
-app.use(livrosRoutes);
+app.use("/livros", livrosRoutes);
+app.use("/autores", autoresRoutes);
 
 app.get("/", (req, res) => {
-  res.json({ message: "API de Biblioteca rodando" });
+  res.json({ message: "API de Biblioteca rodando (ES Modules)" });
 });
 
-module.exports = app;
+export default app;

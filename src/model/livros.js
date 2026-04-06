@@ -67,4 +67,4 @@ const livros = [
   },
 ];
 
-module.exports = livros;
+export default livros;
