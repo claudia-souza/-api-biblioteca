@@ -1,5 +1,5 @@
-// utilizando arrays como banco de dados simulado //
-// Campos: titulo, autor, editora, ISBN, ano de publicacao//
+// utilizando arrays como banco de dados simulado
+// Campos: titulo, autor, editora, ISBN, ano de publicacao
 const livros = [
   {
     id: 1,

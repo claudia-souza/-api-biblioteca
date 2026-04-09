@@ -1,4 +1,4 @@
-import livros from "../model/livros.js";
+import livros from "../models/livros.js";
 
 // ===============================
 // LISTAR TODOS OS LIVROS
@@ -83,7 +83,7 @@ export const buscarPorTitulo = (req, res) => {
     return res.status(400).json({ mensagem: "O título é obrigatório" });
   }
   const livrosFiltrados = livros.filter((l) =>
-    l.titulo.toLowerCase().includes(titulo.toLowerCase())
+    l.titulo.toLowerCase().includes(titulo.toLowerCase()),
   );
   res.json(livrosFiltrados);
 };

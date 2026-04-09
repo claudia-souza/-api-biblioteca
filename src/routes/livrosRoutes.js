@@ -1,35 +1,35 @@
 import express from "express";
 const router = express.Router();
-import * as autoresController from "../controller/autoresController.js";
+import * as livrosController from "../controllers/livrosController.js";
 
 // ======================================
-// ROTA PARA LISTAR TODOS OS AUTORES
+// ROTA PARA LISTAR TODOS OS LIVROS
 // ======================================
-router.get("/", autoresController.listarTodos);
+router.get("/", livrosController.listarTodos);
 
 // ======================================
-// ROTA PARA BUSCAR AUTOR POR NOME
+// ROTA PARA BUSCAR LIVRO POR TITULO
 // ======================================
-router.get("/busca", autoresController.buscarPorNome);
+router.get("/busca", livrosController.buscarPorTitulo);
 
 // ======================================
-// ROTA PARA BUSCAR AUTOR POR ID
+// ROTA PARA BUSCAR LIVRO POR ID
 // ======================================
-router.get("/:id", autoresController.buscarPorId);
+router.get("/:id", livrosController.buscarPorId);
 
 // ======================================
-// ROTA PARA CADASTRAR UM NOVO AUTOR
+// ROTA PARA CADASTRAR UM NOVO LIVRO
 // ======================================
-router.post("/", autoresController.cadastrar);
+router.post("/", livrosController.cadastrar);
 
 // ======================================
-// ROTA PARA ATUALIZAR UM AUTOR
+// ROTA PARA ATUALIZAR UM LIVRO
 // ======================================
-router.put("/:id", autoresController.atualizar);
+router.put("/:id", livrosController.atualizar);
 
 // ======================================
-// ROTA PARA DELETAR UM AUTOR
+// ROTA PARA DELETAR UM LIVRO
 // ======================================
-router.delete("/:id", autoresController.remover);
+router.delete("/:id", livrosController.remover);
 
 export default router;

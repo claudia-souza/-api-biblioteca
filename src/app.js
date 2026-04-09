@@ -1,8 +1,8 @@
 import express from "express";
 const app = express();
 
-import livrosRoutes from "./route/livrosRoutes.js";
-import autoresRoutes from "./route/autoresRoutes.js";
+import livrosRoutes from "./routes/livrosRoutes.js";
+import autoresRoutes from "./routes/autoresRoutes.js";
 
 app.use(express.json());
 

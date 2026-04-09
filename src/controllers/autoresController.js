@@ -1,5 +1,5 @@
-import autores from "../model/autores.js";
-import livros from "../model/livros.js";
+import autores from "../models/autores.js";
+import livros from "../models/livros.js";
 
 // ===============================
 // LISTAR TODOS OS AUTORES
@@ -80,7 +80,7 @@ export const buscarPorNome = (req, res) => {
     return res.status(400).json({ mensagem: "O nome é obrigatório" });
   }
   const autoresFiltrados = autores.filter((a) =>
-    a.nome.toLowerCase().includes(nome.toLowerCase())
+    a.nome.toLowerCase().includes(nome.toLowerCase()),
   );
   res.json(autoresFiltrados);
 };

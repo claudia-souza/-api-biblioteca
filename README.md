@@ -15,7 +15,6 @@ Evandro de Lima Rodrigues
 - Cláudia Ferreira
 - Thaís Araújo
 - João Pedro Fialho
-- Antonio Tales
 
 ---
 
