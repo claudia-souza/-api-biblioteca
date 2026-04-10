@@ -3,6 +3,7 @@
 Esta é uma API RESTful desenvolvida em **Node.js com Express** para gerenciamento de uma biblioteca de livros.
 
 🎓 Projeto desenvolvido como avaliação da disciplina **Desenvolvimento Web - IFCE**
+- CRUD (Create, Read, Update, Delete), utilizando arrays como banco de dados simulado.
 
 ---
 
